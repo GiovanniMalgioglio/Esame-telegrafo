@@ -7,7 +7,7 @@ class Message:
     def __init__(self, text, sender, receiver):
         self._text = text
         self._sender = sender
-        self._receiver= receiver
+        self._receiver = receiver
 
     @property
     def text(self) -> str:
@@ -22,10 +22,10 @@ class Message:
         return self._receiver
     
     def __len__(self) -> int:
-        lenght = 0
-        for ch in self._text:
-            lenght +=1 
-        return lenght
+        lunghezza = []
+        for lettera in self._text:
+            lunghezza.append(lettera)
+        return len(lunghezza)
 
     def add_station(self, sender, receiver):
         pass
@@ -35,20 +35,21 @@ class Message:
         pass
 
 class Station:
-    def __init__(self, name):
+    def __init__(self,name):
         self._name = name
-        self._messages = [] #received
-
+        self._messages = []
+    
     @property
     def name(self):
         return self._name
 
-    def add_message(self, message: "Message"): #received
-        self.messages.append(message)
-
+    def add_messages(self,message):
+        self._messages.append(message)
+    
     def get_num_messages(self):
         return len(self._messages)
-
+    
     @property
     def messages(self):
         return self._messages
+        

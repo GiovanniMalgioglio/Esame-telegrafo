@@ -76,9 +76,9 @@ def main():
 
     print(mg.get_connected_stations("Nantes"))      # {'Parigi', 'Lione', 'Marsiglia'}
     
-    print("------------------------- R5 -------------------------")
-    print(mg.get_shortest_path("Marsiglia", "Lione"))  # ['Marsiglia', 'Nantes', 'Lione']
-    print(mg.get_shortest_path("Parigi", "Lione"))     # ['Parigi', 'Nantes', 'Lione']
+    # print("------------------------- R5 -------------------------")
+    # print(mg.get_shortest_path("Marsiglia", "Lione"))  # ['Marsiglia', 'Nantes', 'Lione']
+    # print(mg.get_shortest_path("Parigi", "Lione"))     # ['Parigi', 'Nantes', 'Lione']
 
 
 if __name__ == "__main__":
